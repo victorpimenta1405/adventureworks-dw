@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!etl/
+!etl/*.py
+!etl/requirements.txt
+!sql/
+!sql/*.sql

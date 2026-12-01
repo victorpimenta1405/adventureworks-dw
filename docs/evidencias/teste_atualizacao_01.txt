@@ -1,0 +1,10 @@
+ chave_metodo_envio | id_metodo_envio |           nome           | base_envio | taxa_envio 
+--------------------+-----------------+--------------------------+------------+------------
+                  6 |               6 | ETL_TESTE_INCREMENTAL_V2 |       2.50 |       1.00
+(1 row)
+
+ tabela_origem | linhas_processadas 
+---------------+--------------------
+ metodo_envio  |                  1
+(1 row)
+
